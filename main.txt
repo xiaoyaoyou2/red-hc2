@@ -1,0 +1,1 @@
+SECRET: "red_default2"
